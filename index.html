@@ -4,13 +4,34 @@ title: Neuroscientist
 ---
 <section class="hero">
   <h1>Neuroscientist</h1>
-  <p>I chase the brain. I dig into behaviour, and the odd things humans do.</p>
+  <p>Stress gets into everyone's brain. In some, it switches off the wanting. I'd like to know why others get away with it all messed up. Because in the end, we are all, uniquely and beautifully, messed up.</p>
+  <p class="hero-affiliation">MSc King's College London, BSc University of Glasgow. Affiliate researcher at the University of Glasgow.</p>
   <p class="hero-links"><a href="https://orcid.org/0000-0002-6281-2763">ORCID</a></p>
 </section>
 
 <section class="home-block">
   <div class="block-head">
     <span class="block-index">01</span>
+    <h2>Research</h2>
+  </div>
+  {% assign featured = site.projects | where_exp: "project", "project.home_order" | sort: "home_order" %}
+  <ol class="index-list index-list--tight">
+    {% for project in featured %}
+    <li class="index-row">
+      <span class="index-num">{{ forloop.index | plus: 100 | slice: 1, 2 }}</span>
+      <div class="index-content">
+        <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+        <span class="status-tag status-{{ project.status }}">{{ project.status | replace: '-', ' ' }}</span>
+      </div>
+    </li>
+    {% endfor %}
+  </ol>
+  <a class="block-link" href="{{ '/projects/' | relative_url }}">All projects &rarr;</a>
+</section>
+
+<section class="home-block">
+  <div class="block-head">
+    <span class="block-index">02</span>
     <h2>Odd Things</h2>
   </div>
   {% assign favourites = site.posts | where: "favourite", true %}
@@ -21,7 +42,7 @@ title: Neuroscientist
     <li class="index-row">
       <span class="index-num">{{ forloop.index | plus: 100 | slice: 1, 2 }}</span>
       <div class="index-content">
-        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.favourite %} <span class="favourite-tag">&#9733; Favourite</span>{% endif %}
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.favourite %} <span class="favourite-tag">&#9733; Favorite</span>{% endif %}
         <span class="index-meta">{{ post.date | date: "%-d %b %Y" }} &mdash; {{ post.excerpt | strip_html | truncatewords: 16 }}</span>
       </div>
     </li>
@@ -32,7 +53,7 @@ title: Neuroscientist
 
 <section class="home-block">
   <div class="block-head">
-    <span class="block-index">02</span>
+    <span class="block-index">03</span>
     <h2>Elsewhere</h2>
   </div>
   <p>Talks, features and other things I've turned up in, out in the wild.</p>
@@ -41,7 +62,7 @@ title: Neuroscientist
 
 <section class="home-block">
   <div class="block-head">
-    <span class="block-index">03</span>
+    <span class="block-index">04</span>
     <h2>About</h2>
   </div>
   <p>I study why the brain sometimes gets the story wrong, from misattributed thoughts to the cost of getting started.</p>
@@ -50,7 +71,7 @@ title: Neuroscientist
 
 <section class="home-block">
   <div class="block-head">
-    <span class="block-index">04</span>
+    <span class="block-index">05</span>
     <h2>CV</h2>
   </div>
   <a class="cv-download" href="{{ '/files/Martinidou_CV.pdf' | relative_url }}" download>Download one-page short CV</a>

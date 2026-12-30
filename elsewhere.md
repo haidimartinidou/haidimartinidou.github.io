@@ -11,12 +11,12 @@ permalink: /elsewhere/
       <h2>Research Studentship, University of Glasgow</h2>
     </div>
     <p>From 3 to 7 August 2026 I visited the Anatomy Facility at the University of Glasgow as an affiliate researcher, hosted by Dr Ourania Varsou (Senior Lecturer in Anatomy, School of Medicine, Dentistry and Nursing). It was also a small return, since my BSc in Neuroscience was at Glasgow too.</p>
-    <p>The core of the work is the AAUP exchange-programme study, which continues remotely since the visit. It looks at what makes academic exchange in medical education work well for participants from conflict-affected areas. Since the visit I have written the codebook, run the quantitative analysis, built the thematic analysis, drafted the literature review, Methods, Results and Discussion, and co-authored the conference abstract as joint first author, with the aim of shaping this into a transferable framework for running such exchanges successfully. During the week I also had a chance to shadow the development of imaging phantoms with research assistant Kate MacDiarmid, and spent some time at the university's Imaging Centre with Dr Michael Stringer to see MRI scanning in practice.</p>
+    <p>The core of the work is the AAUP exchange-program study, which continues remotely since the visit. It looks at what makes academic exchange in medical education work well for participants from conflict-affected areas. Since the visit I have written the codebook, run the quantitative analysis, built the thematic analysis, drafted the literature review, Methods, Results and Discussion, and co-authored the conference abstract as joint first author, with the aim of shaping this into a transferable framework for running such exchanges successfully. During the week I also had a chance to shadow the development of imaging phantoms with research assistant Kate MacDiarmid, and spent some time at the university's Imaging Centre with Dr Michael Stringer to see MRI scanning in practice.</p>
     <ul class="index-list index-list--tight">
       <li class="index-row">
         <div class="index-content">
           <a href="https://www.gla.ac.uk/schools/medicine/staff/ouraniavarsou/">Dr Ourania Varsou, University of Glasgow</a>
-          <span class="index-meta">Host and supervisor for the visit and the AAUP exchange-programme study.</span>
+          <span class="index-meta">Host and supervisor for the visit and the AAUP exchange-program study.</span>
         </div>
       </li>
     </ul>
@@ -30,7 +30,7 @@ permalink: /elsewhere/
     <div class="video-wrap">
       <iframe src="https://www.youtube.com/embed/N1QAtmpl3r0" title="Why GenAI Models Make Things Up" allowfullscreen></iframe>
     </div>
-    <p>I wrote this episode of Dr Ourania Varsou's GenAI Unpacked series (2025) on why prediction-based models fill gaps and sound confident even when they are wrong. It breaks down what hallucinations are and why they happen, with practical tips for teaching and research.</p>
+    <p>I co-developed this episode of Dr Ourania Varsou's GenAI Unpacked series (2025) on why prediction-based models fill gaps and sound confident even when they are wrong. It breaks down what hallucinations are and why they happen, with practical tips for teaching and research.</p>
   </li>
 
   <li class="home-block">

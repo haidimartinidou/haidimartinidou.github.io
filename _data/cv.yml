@@ -5,7 +5,7 @@
 # workflow has been retired (2026-11) since nothing links to its output
 # any more; see that commit for removal details.
 #
-# personal_info.name/email/phone/links also feed the print-only centered
+# personal_info.name/email/links also feed the print-only centered
 # name/contact header in cv.md (the .cv-print-name / .cv-print-contact
 # block, styled in style.css) that appears only in the generated PDF.
 #
@@ -17,10 +17,9 @@ personal_info:
   name: "Haidi Martinidou"
   tagline: "Neuroscience graduate (BSc Glasgow, MSc King's College London) interested in how chronic stress changes the brain's reward and memory systems to produce anhedonia and apathy, why some brains are more resilient, and whether protecting these systems earlier can delay dementia."
   summary: "My work combines large-cohort analysis, evidence synthesis and patient-facing research."
-  aside: 'I also make visual art: film and digital photography, painting and watercolour, at <a href="https://haidimartinidou.github.io/haidiartin/">haidiartin</a>.'
+  aside: 'I also make visual art: film and digital photography, painting and watercolor, at <a href="https://haidimartinidou.github.io/haidiartin/">haidiartin</a>.'
   interests: "Chronic stress and depression; reward processing and motivation (anhedonia, apathy); memory systems; stress resilience; dementia risk and prevention."
   email: "haidimartinidou@gmail.com"
-  phone: "+30 694 2419907"
   links:
     - label: "Personal Website"
       url: "https://haidimartinidou.github.io"
@@ -50,22 +49,22 @@ experience:
     bullets:
       - "Co-lead, with Dr Varsou (joint first authors), a mixed-methods evaluation of a medical exchange between the University of Glasgow and the Arab American University Palestine (AAUP) for students in conflict-affected settings."
       - "Built the master dataset: entered and verified survey responses, wrote the codebook and documented every missing-data decision."
-      - "Ran the quantitative analysis (descriptive statistics, composite scores, modified Borda scoring of rankings) and the reflexive thematic analysis (Braun and Clarke), integrating both into a transferable framework for international medical exchange programmes."
+      - "Ran the quantitative analysis (descriptive statistics, composite scores, modified Borda scoring of rankings) and the reflexive thematic analysis (Braun and Clarke), integrating both into a transferable framework for international medical exchange programs."
       - "Drafted the literature review, Methods, Results and Discussion; preparing the full manuscript. Abstract submitted to the 20th Annual University of Glasgow Learning &amp; Teaching Conference (April 2027)."
   - title: "Independent Research Project — EEG Analysis (OpenMIIR)"
-    dates: "2026 (ongoing)"
+    dates: "2026 (paused)"
     bullets:
-      - "Self-directed, four-stage EEG pipeline on the OpenMIIR music-imagery dataset: preprocessing, stimulus predictor modelling, TRF encoding, and a generative predictive-coding simulation."
-      - "Using IDyOM to derive per-note surprise and entropy values as predictors of the EEG response to heard and imagined melodies; preprocessing and acoustic predictor stages complete, symbolic (IDyOM) modelling stage in progress."
+      - "Self-directed, four-stage EEG pipeline on the OpenMIIR music-imagery dataset: preprocessing, stimulus predictor modeling, TRF encoding, and a generative predictive-coding simulation."
+      - "Using IDyOM to derive per-note surprise and entropy values as predictors of the EEG response to heard and imagined melodies; preprocessing and acoustic predictor stages complete, symbolic (IDyOM) modeling stage not yet complete."
       - "Reproducible, version-controlled codebase, built and maintained independently alongside formal coursework."
   - title: "Patient Supporter (Fieldwork)"
     organization: "IQVIA, Global Perspectives, Athens"
     dates: "Nov 2024 – Feb 2026"
-    subtitle: "Recognised internally as \"Excel and AI Champion\"."
+    subtitle: "Recognized internally as \"Excel Champion\"."
     bullets:
       - "Ran end-to-end participant recruitment for pharma-sponsored, non-interventional studies across 20+ therapeutic areas: eligibility screening, e-consent, diagnosis verification and scheduling."
       - "Held 500+ conversations with patients and caregivers across 10+ projects, as recruitment lead on several; nominated by my manager to train as a patient-experience interviewer."
-      - "Built recruitment routes for rare and underdiagnosed conditions with no ready participant pool, through outreach to patient organisations, advocates and online communities in the US and UK (e.g., a VEXAS syndrome study)."
+      - "Built recruitment routes for rare and underdiagnosed conditions with no ready participant pool, through outreach to patient organizations, advocates and online communities in the US and UK (e.g., a VEXAS syndrome study)."
       - "Handled sensitive health data under GDPR and industry codes (BHBIA, EPHMRA): PII redaction and adverse-event reporting."
   - title: "Merchandise Coordinator and Neuroscience Advisor (remote)"
     organization: "MindHug, London"
@@ -78,40 +77,40 @@ experience:
     dates: "Jul 2024"
     bullets:
       - "Prepared a review of recent rTMS literature for the clinical team, then observed the clinic's rTMS protocol."
-  - title: "HR Coordinator"
-    organization: "Caffeine Roastery SuperFoods, Thessaloniki"
-    dates: "Oct 2023 – Oct 2024"
-    bullets:
-      - "Built the HR function from the ground up at launch, including recruitment, onboarding and core policies, for a team of 10 staff."
-      - "Trained and worked front-of-house shifts (barista, cashier, food preparation) to understand each role first-hand, then designed structured interviews and onboarding around them."
   - title: "Editorial and Administrative Assistant"
     organization: "psychology.gr"
     dates: "Jan 2024 – Mar 2024"
     bullets:
-      - "Proofread, formatted and search-engine-optimised articles on psychology and mental health before publication."
+      - "Proofread, formatted and search-engine-optimized articles on psychology and mental health before publication."
       - "Coordinated online webinar events, including scheduling and answering participant questions."
   - title: "Sales and Administration"
     organization: "Alterlife"
     dates: "Jan 2023 – Aug 2023"
     bullets:
       - "Prepared weekly and monthly financial reports feeding into the chain's monthly department ranking across 75 branches; the department placed first or second most months."
-      - "Trained in communication, the customer funnel and sales technique: greeting, touring and converting walk-in enquiries without working on commission."
+      - "Trained in communication, the customer funnel and sales technique: greeting, touring and converting walk-in inquiries without working on commission."
       - "Built strong clientele relationships; received extensive training in managerial communication and the role itself."
   - title: "Master's Dissertation — Reward, Risk, and Fairness Processing"
     organization: "King's College London"
     dates: "2022 – 2023"
     subtitle: "\"The Connection Between Processing Fairness and Reward-Risk Prediction in the Human Brain\""
     bullets:
-      - "Narrative synthesis screening over 350 papers and synthesising 10 in depth, across fMRI, EEG, PET, TMS, and tDCS."
+      - "Narrative synthesis screening over 350 papers and synthesizing 10 in depth, across fMRI, EEG, PET, TMS, and tDCS."
       - "Found valuation and prediction-error signals across methods, but the literature could not show whether an unfair outcome drives learning or reflects a stable way of weighting outcomes."
       - "Supervisor: Dr Gisele Dias."
+  - title: "HR Coordinator"
+    organization: "Caffeine Roastery SuperFoods, Thessaloniki"
+    dates: "Apr 2022 – Nov 2022"
+    bullets:
+      - "Built the HR function from the ground up at launch, including recruitment, onboarding and core policies, for a team of 10 staff."
+      - "Trained and worked front-of-house shifts (barista, cashier, food preparation) to understand each role first-hand, then designed structured interviews and onboarding around them."
   - title: "Undergraduate Dissertation — Diet and Depression Risk"
     organization: "University of Glasgow"
     dates: "2020 – 2021"
     subtitle: "\"The Association Between Mediterranean Diet and Depression Risk\""
     bullets:
-      - "Analysed UK Biobank data (N = 502,359) using binary logistic regression in Stata, testing six Mediterranean-style dietary components (oily and non-oily fish, fruit, salad and raw vegetables, cooked vegetables, processed meat) against self-reported depression."
-      - "Used stepwise adjustment for age, sex, smoking, medication, area deprivation, education and month of assessment; small protective associations persisted, largest for oily fish (OR 0.90). Now being prepared as a manuscript."
+      - "Analyzed UK Biobank data (N = 502,359) using binary logistic regression in Stata, testing six Mediterranean-style dietary components (oily and non-oily fish, fruit, salad and raw vegetables, cooked vegetables, processed meat) against self-reported depression."
+      - "Used stepwise adjustment for age, sex, smoking, medication, area deprivation, education and month of assessment; small protective associations persisted, largest for oily fish (OR 0.90). Preprint: <a href=\"https://doi.org/10.31234/osf.io/j23ur_v1\">https://doi.org/10.31234/osf.io/j23ur_v1</a>."
       - "Supervisor: Dr Donald Lyall."
   - title: "Living Support Assistant"
     organization: "University of Glasgow, Kelvinhaugh Residences"
@@ -130,14 +129,14 @@ skills:
   - category: "Languages"
     items: "Greek (native); English (fluent); French (basic, learning)."
   - category: "Music and arts"
-    items: "Choir, Filippos Glee, Athens (2025–2026); jazz singing lessons; lead singer with local bands, including a fundraising concert (2016–2019); Megaro Mousikis Thessalonikis choir (2011–2014); violin, Conservatory of Northern Greece (2008–2014; lead violin 2012, awards of excellence); theatre training, Andreas Voutsinas drama school (2007–2014)."
+    items: "Choir, Filippos Glee, Athens (2025–2026); jazz singing lessons; lead singer with local bands, including a fundraising concert (2016–2019); Megaro Mousikis Thessalonikis choir (2011–2014); violin, Conservatory of Northern Greece (2008–2014; lead violin 2012, awards of excellence); theater training, Andreas Voutsinas drama school (2007–2014)."
 
 # Independent (non-research) builds. Rendered as "Independent Projects".
 projects:
   - name: "ForFun"
     date: "2026"
     url: "https://forfun-alpha.vercel.app"
-    description: "Designed and launched an application-tracking web app for programmes, jobs and grants, with a freemium AI search feature (Next.js, Supabase)."
+    description: "Designed and launched an application-tracking web app for programs, jobs and grants, with a freemium AI search feature (Next.js, Supabase)."
   - name: "Zanzibar"
     date: "2026"
     url: "https://github.com/haidimartinidou/Zanzibar"
@@ -150,7 +149,7 @@ projects:
 # Public-facing writing and talks. Rendered as "Science Communication".
 writing:
   - title: "Why GenAI Models Make Things Up"
-    outlet: "GenAI Unpacked (YouTube, Dr O. Varsou): wrote the episode on AI hallucinations; 1,600+ views"
+    outlet: "GenAI Unpacked (YouTube, Dr O. Varsou): co-developed the episode on AI hallucinations; 1,600+ views"
     date: "2025"
     url: "https://www.youtube.com/watch?v=N1QAtmpl3r0"
   - title: "Contributing writer on neuroscience, AI, social commentary and modern history"
@@ -165,7 +164,7 @@ writing:
     date: "June 2024"
     url: "https://parallaximag.gr/parallax-view/nto-re-mi-giname-synaisthimatikoi-ti-ekanan-oi-coldplay-stin-athina"
   - title: "Academic site and blog, Odd Things (haidimartinidou.github.io)"
-    outlet: "essays on neuroscience and behaviour, e.g. a neuro-computational account of procrastination"
+    outlet: "essays on neuroscience and behavior, e.g. a neuro-computational account of procrastination"
     date: "2025–26"
     url: "https://haidimartinidou.github.io/articles/"
 
@@ -174,7 +173,7 @@ writing:
 publications:
   - citation: "Martinidou H., Lyall D.M. Mediterranean-style dietary components and self-reported depression: a cross-sectional analysis of 502,359 UK adults in the UK Biobank cohort. Preprint (PsyArXiv). <a href=\"https://doi.org/10.31234/osf.io/j23ur_v1\">https://doi.org/10.31234/osf.io/j23ur_v1</a>"
   - citation: "Varsou O.*, Martinidou H.*, Malik Z., Walters M. Evaluation of the University of Glasgow–AAUP medical exchange programme: a transferable framework (working title). *Equal contribution. Manuscript in preparation."
-  - citation: "Martinidou H., et al. Living with artificial neural networks: experience-dependent structural plasticity of the human brain in the age of AI (working title). To be submitted to Current Issues in Molecular Biology (MDPI)."
+  - citation: "Martinidou H., Theotokis P. A Framework for Brain Plasticity in Human-AI Interaction. Perspective, submitted to Discover Neuroscience, Dec 2026. My role: literature search, original draft, Figure 1 and tables; framework co-developed with P. Theotokis."
   - citation: "Chatzisavvidou A., et al. Molecular mechanisms underlying human neocortical evolution (working title). To be submitted to Current Issues in Molecular Biology (MDPI)."
 
 conferences:
@@ -198,7 +197,7 @@ conferences:
 references:
   - name: "Dr Ourania Varsou"
     affiliation: "University of Glasgow"
-    note: "Supervisor, affiliate research post and AAUP exchange-programme study. Email on request."
+    note: "Supervisor, affiliate research post and AAUP exchange-program study. Email on request."
   - name: "Dr Donald Lyall"
     affiliation: "University of Glasgow"
     note: "BSc dissertation supervisor. Email on request."

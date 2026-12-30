@@ -11,7 +11,7 @@ permalink: /articles/
   <li class="index-row">
     <span class="index-num">{{ forloop.index | plus: 100 | slice: 1, 2 }}</span>
     <div class="index-content">
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.favourite %} <span class="favourite-tag">&#9733; Favourite</span>{% endif %}
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% if post.favourite %} <span class="favourite-tag">&#9733; Favorite</span>{% endif %}
       <span class="index-meta">{{ post.date | date: "%-d %b %Y" }} &mdash; {{ post.excerpt | strip_html | truncatewords: 20 }}</span>
     </div>
   </li>

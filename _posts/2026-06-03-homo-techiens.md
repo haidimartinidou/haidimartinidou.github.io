@@ -33,7 +33,7 @@ Friend: *awkward silence*
 
 Will our protagonist improve her habits or will she continue to embark on a journey of cyberchondria?
 
-Let's fast forward to 2025. We're the generation that makes fitness cool again. Ergo, we choose wearables to gain access to a more tailored approach than a search engine. The personalisation makes the data more reliable. And the narrative changes:
+Let's fast forward to 2025. We're the generation that makes fitness cool again. Ergo, we choose wearables to gain access to a more tailored approach than a search engine. The personalization makes the data more reliable. And the narrative changes:
 
 A boy wakes up in his 20s after a good 9-hour sleep.
 

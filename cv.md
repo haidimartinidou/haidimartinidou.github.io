@@ -9,7 +9,6 @@ permalink: /cv/
   <h1 class="cv-print-name">{{ cv.personal_info.name }}</h1>
   <p class="cv-print-contact">
     <a href="mailto:{{ cv.personal_info.email }}">{{ cv.personal_info.email }}</a>
-    {%- if cv.personal_info.phone %} | {{ cv.personal_info.phone }}{% endif -%}
     {% for link in cv.personal_info.links %} | <a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
   </p>
   <p class="cv-print-intro">{{ cv.personal_info.tagline }} {{ cv.personal_info.summary }}</p>
@@ -18,7 +17,6 @@ permalink: /cv/
   {% if cv.personal_info.aside %}<p class="cv-aside">{{ cv.personal_info.aside }}</p>{% endif %}
   <div class="cv-links">
     <a href="mailto:{{ cv.personal_info.email }}">{{ cv.personal_info.email }}</a>
-    {%- if cv.personal_info.phone %}<span>{{ cv.personal_info.phone }}</span>{% endif -%}
     {% for link in cv.personal_info.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
   </div>
 </div>

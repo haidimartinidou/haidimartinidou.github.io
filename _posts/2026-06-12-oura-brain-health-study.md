@@ -13,7 +13,7 @@ In my fourth year at Glasgow, we were given an open brief: write a grant proposa
 
 The design combined smartphone screen-time logs with smartwatch data on sleep, physical activity and sedentary time, then measured memory, concentration, mood and anxiety across different age groups and populations. It even sketched a small intervention, where part of the sample would lower their daily internet time so we could track what changed. At the time, consumer wearables still felt too noisy to count as serious neuroscience.
 
-This month, Oura launched a Brain Health Study through its Oura Labs platform, in partnership with Cambridge Cognition. It pairs validated digital cognitive assessments with the ring's continuous physiological data, aiming to map how sleep, recovery and everyday behaviour relate to cognitive function over time. A week earlier, Oura had filed a draft registration statement with the SEC for a potential IPO.
+This month, Oura launched a Brain Health Study through its Oura Labs platform, in partnership with Cambridge Cognition. It pairs validated digital cognitive assessments with the ring's continuous physiological data, aiming to map how sleep, recovery and everyday behavior relate to cognitive function over time. A week earlier, Oura had filed a draft registration statement with the SEC for a potential IPO.
 
 So the design I once thought was naive is now shipping to millions of fingers, and heading for the public markets. Honestly, that thrills me.
 

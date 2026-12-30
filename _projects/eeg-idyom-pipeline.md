@@ -8,6 +8,6 @@ repo_url: "https://github.com/haidimartinidou/eegmodeling-openmiir"
 summary: "A four-stage EEG pipeline on the OpenMIIR music-imagery dataset, using IDyOM to derive per-note surprise and entropy as predictors of the EEG response to heard and imagined melodies."
 ---
 
-Self-directed, reproducible pipeline built and maintained independently alongside coursework: preprocessing, stimulus predictor modelling, TRF encoding, and a generative predictive-coding simulation.
+Self-directed, reproducible pipeline built and maintained independently alongside coursework: preprocessing, stimulus predictor modeling, TRF encoding, and a generative predictive-coding simulation.
 
-Preprocessing and the acoustic predictor stage are complete; the symbolic (IDyOM) modelling stage is in progress. Paused September to November 2026.
+Preprocessing and the acoustic predictor stage are complete; the symbolic (IDyOM) modeling stage is not yet complete. The project is currently paused.

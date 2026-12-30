@@ -1,9 +1,26 @@
 ---
-title: "Living with Artificial Neural Networks"
-status: in-preparation
+title: "A Framework for Brain Plasticity in Human-AI Interaction"
+status: submitted
 category: research
 order: 3
-summary: "Conceptual review on experience-dependent structural plasticity in the age of AI, for an MDPI Current Issues in Molecular Biology special issue. I lead the literature synthesis and developed the central framework."
+home_order: 2
+summary: "Perspective with Dr Paschalis Theotokis, submitted to Discover Neuroscience (Dec 2026), on when habitual AI use supports or erodes the brain's own function."
 ---
 
-Conceptual review on experience-dependent structural plasticity of the human brain in the age of AI, for an MDPI Current Issues in Molecular Biology special issue. I lead the literature synthesis and developed the central framework.
+Martinidou H., Theotokis P. Perspective, submitted to Discover Neuroscience, Dec 2026.
+
+## Question
+
+When does habitual AI use support the brain's own function, and when does it erode it?
+
+## Method
+
+This is a Perspective based on a literature search. It uses that literature to develop a framework for experience-dependent plasticity in people who use AI regularly.
+
+## Argument
+
+The framework has three pathways: augmentation, substitution and reallocation. Direct evidence of structural change from AI use is still very limited, so the framework should be read as a proposal and not as proof that such change occurs. It makes testable predictions that future studies can check.
+
+## My role
+
+I did the literature search, wrote the original draft, and made Figure 1 and the tables. I co-developed the framework with P. Theotokis.
