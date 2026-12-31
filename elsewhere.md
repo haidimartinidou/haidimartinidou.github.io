@@ -8,23 +8,6 @@ permalink: /elsewhere/
   <li class="home-block">
     <div class="block-head">
       <span class="block-index">01</span>
-      <h2>Research Studentship, University of Glasgow</h2>
-    </div>
-    <p>From 3 to 7 August 2026 I visited the Anatomy Facility at the University of Glasgow as an affiliate researcher, hosted by Dr Ourania Varsou (Senior Lecturer in Anatomy, School of Medicine, Dentistry and Nursing). It was also a small return, since my BSc in Neuroscience was at Glasgow too.</p>
-    <p>The core of the work is the AAUP exchange-program study, which continues remotely since the visit. It looks at what makes academic exchange in medical education work well for participants from conflict-affected areas. Since the visit I have written the codebook, run the quantitative analysis, built the thematic analysis, drafted the literature review, Methods, Results and Discussion, and co-authored the conference abstract as joint first author, with the aim of shaping this into a transferable framework for running such exchanges successfully. During the week I also had a chance to shadow the development of imaging phantoms with research assistant Kate MacDiarmid, and spent some time at the university's Imaging Centre with Dr Michael Stringer to see MRI scanning in practice.</p>
-    <ul class="index-list index-list--tight">
-      <li class="index-row">
-        <div class="index-content">
-          <a href="https://www.gla.ac.uk/schools/medicine/staff/ouraniavarsou/">Dr Ourania Varsou, University of Glasgow</a>
-          <span class="index-meta">Host and supervisor for the visit and the AAUP exchange-program study.</span>
-        </div>
-      </li>
-    </ul>
-  </li>
-
-  <li class="home-block">
-    <div class="block-head">
-      <span class="block-index">02</span>
       <h2><a href="https://www.youtube.com/watch?v=N1QAtmpl3r0">Why GenAI Models Make Things Up</a></h2>
     </div>
     <div class="video-wrap">
@@ -35,7 +18,7 @@ permalink: /elsewhere/
 
   <li class="home-block">
     <div class="block-head">
-      <span class="block-index">03</span>
+      <span class="block-index">02</span>
       <h2>Parallaxi Magazine</h2>
     </div>
     <p>Parallaxi is an independent magazine based in Thessaloniki, Greece, covering culture, public life and social commentary, roughly equivalent to an alternative city paper. I have contributed essays connecting neuroscience to music, technology and society since 2023.</p>
@@ -57,7 +40,7 @@ permalink: /elsewhere/
 
   <li class="home-block">
     <div class="block-head">
-      <span class="block-index">04</span>
+      <span class="block-index">03</span>
       <h2>Conferences</h2>
     </div>
     <ul class="index-list index-list--tight">
@@ -84,7 +67,7 @@ permalink: /elsewhere/
 
   <li class="home-block">
     <div class="block-head">
-      <span class="block-index">05</span>
+      <span class="block-index">04</span>
       <h2>Neuroscience Advisor, MindHug</h2>
     </div>
     <p>Aug&ndash;Nov 2024. Reviewed workshop slides and teaching materials for mental-health workshops at UK universities with the lead psychologist, correcting claims for neuroscientific accuracy.</p>
@@ -92,7 +75,7 @@ permalink: /elsewhere/
 
   <li class="home-block">
     <div class="block-head">
-      <span class="block-index">06</span>
+      <span class="block-index">05</span>
       <h2>Odd Things</h2>
     </div>
     <p>My blog, at <a href="{{ '/articles/' | relative_url }}">/articles/</a>.</p>
